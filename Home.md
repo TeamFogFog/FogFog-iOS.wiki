@@ -3,15 +3,19 @@
 <br />
 
 ## 🗓 Plans
-- Tech Stacks
-- Features
+<ul>
+  <li><a href="https://github.com/TeamFogFog/FogFog-iOS/wiki/Tech-Stacks">🛠 Tech Stacks</a></li>
+  <li><a href="https://github.com/TeamFogFog/FogFog-iOS/wiki/Features">💾 Features</a></li>
+</ul>
 
 <br />
 
 ## 💨 The Rules of Co-operation
 
-- Ground Rule
-- Git Branch Strategy
-- Coding Convention Guide
-- Commit Convention Guide
-- Folder Architecture
+<ul>
+  <li><a href="https://github.com/TeamFogFog/FogFog-iOS/wiki/Ground-Rule">📚 Ground Rule</a></li>
+  <li><a href="https://github.com/TeamFogFog/FogFog-iOS/wiki/Git-Flow-Branch-Strategy">📕 Git Branch Strategy</a></li>
+  <li><a href="https://github.com/TeamFogFog/FogFog-iOS/wiki/Coding-Convention-Guide">📗 Coding Convention Guide</a></li>
+  <li><a href="https://github.com/TeamFogFog/FogFog-iOS/wiki/Commit-Convention-Guide">📘 Commit Convention Guide</a></li>
+  <li><a href="https://github.com/TeamFogFog/FogFog-iOS/wiki/Folder-Architecture">📙 Folder Architecture</a></li>
+</ul>

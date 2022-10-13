@@ -2,6 +2,7 @@
 
 ### Architecture
 - MVVM Architecture
+- Clean Architecture
 - Input/Output Modeling
 - Coordinator Pattern
 

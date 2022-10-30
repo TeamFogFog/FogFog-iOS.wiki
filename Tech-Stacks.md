@@ -2,7 +2,6 @@
 
 ### Architecture
 - MVVM Architecture
-- Clean Architecture
 - Input/Output Modeling
 - Coordinator Pattern
 
@@ -14,14 +13,10 @@
 ### Data Binding, Event Driven
 - RxSwift
 - RxCocoa
-- Combine
 
 ### Networking
 - RxMoya
 - Moya
-
-### Project Managing Tool
-- Tuist
 
 ### Dependency Manager
 - SPM(Swift Package Manager)

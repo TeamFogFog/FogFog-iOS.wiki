@@ -1,11 +1,10 @@
 ## GitHub Rules
 
-### Fork
-- 은주: 상관없음
-- 승찬: 상관없음 -> fork가 더 편함
-- fork 더 편함
+### 공동 작업 룰
 
-땅땅 fork
+> Remote Repository를 fork하여 작업을 진행합니다.
+
+<br />
 
 ### PR Templates
 
